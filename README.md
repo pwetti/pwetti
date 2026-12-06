@@ -21,7 +21,7 @@ ${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 ${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#BAF9FF}pro⠀⠀.}}$ ${\textsf{\color{#A7DAF5}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#83B0EC}⠀⠀multiship}}$ ${\textsf{\color{#7C7DC3}⠀⠀.⠀⠀profic}}$
 
 <p align="center">
-${\textsf{\color{#FFE9FF}⠀sign⠀⠀straw}}$ ${\textsf{\color{#F5B9F1}⠀⠀or}}$ ${\textsf{\color{#8876C6}⠀⠀atabook⠀!}}$
+${\textsf{\color{#FFE9FF}sign⠀⠀straw}}$ ${\textsf{\color{#F5B9F1}⠀⠀or}}$ ${\textsf{\color{#8876C6}⠀⠀atabook⠀!}}$
 
 <p align=center>
   <a href="https://pawfecttt.straw.page">
