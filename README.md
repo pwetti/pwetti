@@ -1,42 +1,37 @@
-<img src="https://files.catbox.moe/3062mv.png" width="250" align="right">
-
-<table><tr><td>
-<p aligne="left">
- ⠀⠀⠀ ⠀ <img src="ezgif-77f4d85226f2e002.gif"> ${\textsf{\color{#ffffff}ㅤㅤㅤ ׂ   kittyㅤㅤ}}$ ${\textsf{\color{#FFF5FE} ᵒʳ }}$ ${\textsf{\color{#F9DBF6}ㅤㅤcupㅤ⠀ㅤ𓏼 }}$
+<p align=center>
+<img src="Tumblr_l_1571196071682764.gif" width="380" align="center">
 </p>
-  
 
- <p align="left">
-${\textsf{\color{#F2CFEC}⠀⠀𓎟𓎟⠀⠀  ⠀he   ⠀⠀}}$ ${\textsf{\color{#E7BEDE}/  ⠀ ⠀they}}$ ${\textsf{\color{#D9ADD4}  ⠀ ⠀/   ⠀⠀kittyㅤ⠀⠀}}$ <img src="IMG-1847.gif">۫ ׅ
+<p align=center>
+<img src="Sans titre 347_20261205122609.png" width="345" align="center">
+</p>
+
+<p align="center">
+ ⠀⠀⠀ ⠀ ${\textsf{\color{#FFE0FE}⠀♡⠀⠀⠀⠀⠀kitty⠀⠀⠀}}$ ${\textsf{\color{#FFF5FE}or}}$ ${\textsf{\color{#FFF1FF}⠀⠀⠀cupㅤ⠀⠀⠀ㅤ𓏼⠀⠀⠀⠀⠀}}$
+</p>
+
+ <p align="center">
+${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}ノ   ⠀⠀they}}$ ${\textsf{\color{#FFE0FE}   ⠀⠀ノ   ⠀⠀kittyㅤ⠀⠀⠀}}$
  </p>
 
- <p align="left">
-${\textsf{\color{#A883B1}⠀꒰⠀darkshipper⠀⠀⠀,⠀⠀⠀}}$ ${\textsf{\color{#9978A8}proshipper}}$ ${\textsf{\color{#625275}⠀⠀⠀,⠀⠀⠀profic⠀꒱⠀}}$ 
- </p>
+<p align="center">
+${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 
-&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://kittiest.atabook.org">
-    <img src="Sans titre 318_20261107203649.png" width="150">
+<p align="center">
+${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#BAF9FF}pro⠀⠀.}}$ ${\textsf{\color{#A7DAF5}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#83B0EC}⠀⠀multiship}}$ ${\textsf{\color{#7C7DC3}⠀⠀.⠀⠀profic}}$
+
+<p align="center">
+${\textsf{\color{#FFE9FF}⠀sign⠀⠀ata}}$ ${\textsf{\color{#F5B9F1}⠀⠀or}}$ ${\textsf{\color{#8876C6}⠀⠀strawpage⠀!}}$
+
+<p align=center>
+  <a href="https://pawfecttt.straw.page">
+    <img src="Sans titre 347_20261205230215.png" width="150">
   </a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://pawfecttt.straw.page">
-    <img src="Sans titre 318_20261107204024.png" width="150">
+  <a href="https://kittiest.atabook.org">
+    <img src="Sans titre 347_20261205225733.png" width="150">
+   
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   
   </a>
-
- <p align="left">
-${\textsf{\color{#ffffff}⠀⠀⠀⠀⠀⠀⠀⠀click⠀⠀⠀}}$ ${\textsf{\color{#E7BEDE}on⠀⠀⠀the⠀⠀⠀}}$ ${\textsf{\color{#ffffff}images}}$ 
- </p>
-
-</td></tr></table>
-
-
-<details>
-  <summary>
-    <img src="Tumblr_l_1571196071682764.gif" alt="Show details" width="410">
-  </summary>
- 
-  <img src="Sans titre 271_20260928164833.png" width="380"><br>  
-  <img src="Sans titre 271_20260928164837.png" width="380">
-
-  hi hallo hai moe ily ok? /p
-</details>
+</p>
